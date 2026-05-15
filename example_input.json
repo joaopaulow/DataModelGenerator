@@ -1,0 +1,37 @@
+{
+  "dmName": "dmpricemarcaexemplo",
+  "entityName": "BrandExample",
+  "tableName": "prc_dmMarcaExemplo",
+  "carolResourceConst": "DMPRICEMARCAEXEMPLO",
+  "addToAsEnumerable": true,
+  "fields": [
+    {
+      "name": "BrandCode",
+      "carolJsonProperty": "pricecodmarca",
+      "csharpType": "long",
+      "columnName": "codigoMarca",
+      "columnType": "BIGINT",
+      "isRequired": true,
+      "isUniqueKey": true
+    },
+    {
+      "name": "ShortDescription",
+      "carolJsonProperty": "pricedescricaoreduzida",
+      "csharpType": "string",
+      "columnName": "descricaoReduzida",
+      "columnType": "VARCHAR(300)",
+      "isRequired": true,
+      "isUniqueKey": false
+    },
+    {
+      "name": "IsActive",
+      "carolJsonProperty": "priceativo",
+      "csharpType": "bool",
+      "columnName": "ativo",
+      "columnType": "BOOLEAN",
+      "isRequired": false,
+      "isUniqueKey": false
+    }
+  ],
+  "uniqueIndexFields": ["BrandCode"]
+}
